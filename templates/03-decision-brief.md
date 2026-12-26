@@ -66,7 +66,7 @@ Example:
 | Role | Name | Decision | Date |
 |---|---|---|---|
 | Sponsor | | ☐ Approve  ☐ Reject  ☐ Defer | |
-| PMO | Armin K | (Recorded in RAID — D-XXX) | |
+| PMO | PM | (Recorded in RAID — D-XXX) | |
 
 ---
 
@@ -79,4 +79,4 @@ Example:
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

@@ -92,4 +92,4 @@ NEXT MEETING: YYYY-MM-DD
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

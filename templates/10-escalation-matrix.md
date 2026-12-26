@@ -65,11 +65,11 @@ SUBJECT:   ESC-XXX — [Brief issue description]
 
 ## Anti-patterns to avoid
 
-- ❌ "Escalating for visibility" — escalation is for **decisions**, not for FYIs. Use the weekly status report for visibility.
-- ❌ Skipping levels — if you go straight to the Sponsor when L2 should handle it, you undermine the structure.
-- ❌ Verbal-only escalation — if it's not written, it didn't happen. Always confirm in email/ticket.
-- ❌ Stockpiling — three small issues escalated together = noise. Escalate the first time the threshold is hit.
+- "Escalating for visibility" — escalation is for **decisions**, not for FYIs. Use the weekly status report for visibility.
+- Skipping levels — if you go straight to the Sponsor when L2 should handle it, you undermine the structure.
+- Verbal-only escalation — if it's not written, it didn't happen. Always confirm in email/ticket.
+- Stockpiling — three small issues escalated together = noise. Escalate the first time the threshold is hit.
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

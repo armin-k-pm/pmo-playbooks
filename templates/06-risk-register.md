@@ -21,8 +21,8 @@
 
 | ID | Date raised | Risk description | Category | P | I | Score | Owner | Mitigation strategy | Contingency | Status | Next review |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| RR-001 | 2026-05-12 | Vendor X cannot deliver hardware before W34 | Supply | 4 | 5 | 20 | Armin K | Source from secondary vendor; pre-buy buffer | Slip M4 by 2 weeks | Active mitigation | W22 |
-| RR-002 | 2026-05-14 | GPSR producer info missing on 3 SKUs | Compliance | 3 | 4 | 12 | Compliance | Update listing copy; verify LUCID | Pause listing | Mitigating | W21 |
+| RR-001 | 2026-05-12 | Vendor X cannot deliver hardware before W22 | Supply | 4 | 5 | 20 | PM | Source from secondary vendor; pre-buy buffer | Slip M4 by 2 weeks | Active mitigation | W22 |
+| RR-002 | 2026-05-13 | GPSR producer info missing on 3 SKUs | Compliance | 3 | 4 | 12 | Compliance | Update listing copy; verify LUCID | Pause listing | Mitigating | W21 |
 | RR-003 | 2026-05-13 | Key process owner on leave during go-live | Resource | 3 | 3 | 9 | PM | Identify deputy; cross-train | Reschedule cut-over | Monitor | W23 |
 
 **Categories used:** Supply · Compliance · Resource · Technical · Financial · Reputation · Stakeholder · Regulatory
@@ -49,4 +49,4 @@ Risk owner  →  PM / PMO  →  Sponsor  →  SteerCo  →  Executive
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

@@ -11,7 +11,7 @@
 
 | ID | Date raised | Action | Owner | Due | Priority | Status | Linked to |
 |---|---|---|---|---|---|---|---|
-| AC-001 | 2026-05-12 | Confirm vendor X delivery date in writing | Armin K | 2026-05-19 | High | In progress | R-001 |
+| AC-001 | 2026-05-12 | Confirm vendor X delivery date in writing | PM | 2026-05-19 | High | In progress | R-001 |
 | AC-002 | 2026-05-12 | Update GPSR producer info on 3 SKUs | Compliance Lead | 2026-05-20 | High | Open | R-002 |
 | AC-003 | 2026-05-13 | Book SteerCo room for W22 review | PMO Assist | 2026-05-15 | Low | Done | — |
 
@@ -36,4 +36,4 @@
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

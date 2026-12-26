@@ -14,8 +14,8 @@
 
 | ID | Date raised | Risk description | Category | Probability (1–5) | Impact (1–5) | Score | Owner | Mitigation | Status | Next review |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-001 | 2026-05-12 | Vendor X cannot deliver hardware before W34 | Supply | 4 | 5 | 20 | Armin K | Source from secondary vendor; pre-buy buffer stock | Open | W22 |
-| R-002 | 2026-05-14 | GPSR producer info missing on 3 SKUs | Compliance | 3 | 4 | 12 | Compliance Lead | Update listing copy; verify LUCID number | Mitigating | W21 |
+| R-001 | 2026-05-12 | Vendor X cannot deliver hardware before W22 | Supply | 4 | 5 | 20 | PM | Source from secondary vendor; pre-buy buffer stock | Open | W22 |
+| R-002 | 2026-05-13 | GPSR producer info missing on 3 SKUs | Compliance | 3 | 4 | 12 | Compliance Lead | Update listing copy; verify LUCID number | Mitigating | W21 |
 
 **Escalation rule:** Score ≥ 15 (P×I) → escalate to Sponsor within 48h.
 
@@ -36,7 +36,7 @@
 
 | ID | Date raised | Issue | Impact | Owner | Resolution | Status | Closed date |
 |---|---|---|---|---|---|---|---|
-| I-001 | 2026-05-10 | Production data export missing W18 | Reporting delayed 5 days | Data Lead | Manual export until pipeline fixed | In progress | — |
+| I-001 | 2026-05-11 | Production data export missing W18 | Reporting delayed 5 days | Data Lead | Manual export until pipeline fixed | In progress | — |
 
 ---
 
@@ -59,4 +59,4 @@
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

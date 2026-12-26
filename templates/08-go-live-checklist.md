@@ -64,4 +64,4 @@ If any **bold-priority item** at T-1 day is not ✓, escalate to Sponsor for go/
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

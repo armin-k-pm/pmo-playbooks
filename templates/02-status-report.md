@@ -3,19 +3,19 @@
 > One page. Exceptions first. Sponsor reads in 60 seconds.
 
 **Project:** `[Project name]`
-**Reporting week:** `W21 · 2026-05-19 → 2026-05-23`
+**Reporting week:** `W21 · 2026-05-18 → 2026-05-22`
 **PM:** `[Name]`
 **Sponsor:** `[Name]`
 **Distribution:** Sponsor · SteerCo · Workstream leads
 
 ---
 
-## 🚦 Overall status
+## Overall status
 
 | Dimension | RAG | Trend | Note |
 |---|---|---|---|
 | Scope | 🟢 | → | Within agreed baseline |
-| Schedule | 🟡 | ↘ | 1 milestone slipped 1 week (M4 → W23) |
+| Schedule | 🟡 | ↘ | 1 milestone slipped 1 week (M4 → W22) |
 | Budget | 🟢 | → | CPI 1.04 (under budget) |
 | Quality | 🟢 | → | 0 defects above S2 |
 | Risk | 🟡 | ↗ | 2 new risks raised (compliance + vendor) |
@@ -24,13 +24,13 @@
 
 ---
 
-## ✅ This week — delivered
+## This week — delivered
 
 - Workstream 2 — Build phase 80% complete; UAT environment provisioned.
 - Compliance review for GPSR completed for 24 of 27 SKUs.
 - Vendor X contract signed; secondary source confirmed.
 
-## 📅 Next week — planned
+## Next week — planned
 
 - Close UAT; freeze scope for go-live W25.
 - Decision needed: phased rollout (DE → AT → CH) vs. simultaneous (see Decision Brief D-003).
@@ -38,16 +38,16 @@
 
 ---
 
-## ⚠️ Exceptions (only items needing sponsor / SteerCo attention)
+## Exceptions (only items needing sponsor / SteerCo attention)
 
 | ID | Item | Impact | Decision requested | By when |
 |---|---|---|---|---|
-| EX-1 | Vendor X hardware delivery slipped 1 week | M4 moves W22 → W23 | Approve buffer use OR accept slip | Mon W22 |
+| EX-1 | Vendor X hardware delivery slipped 1 week | M4 moves W21 → W22 | Approve buffer use OR accept slip | Tue W22 |
 | EX-2 | GPSR compliance gap on 3 SKUs | Cannot publish until resolved | Approve €4,200 expedited review | Wed W22 |
 
 ---
 
-## 📊 Key numbers
+## Key numbers
 
 | KPI | This week | Last week | Trend |
 |---|---|---|---|
@@ -59,7 +59,7 @@
 
 ---
 
-## 🔮 Forward look (next 3 weeks)
+## Forward look (next 3 weeks)
 
 - **W22** — SteerCo go/no-go for phased rollout · UAT freeze
 - **W23** — Vendor delivery + integration · Compliance sign-off
@@ -77,4 +77,4 @@
 
 ---
 
-<sub>Template by Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>
+<sub>Armin K · [pmo-playbooks](https://github.com/armin-k-pm/pmo-playbooks) · MIT</sub>

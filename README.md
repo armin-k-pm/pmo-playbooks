@@ -1,70 +1,36 @@
-# PMO Playbooks & Templates
+# PMO Playbooks
 
-A collection of project-management templates I keep coming back to. Plain Markdown — drop into any project repo, Notion page, Confluence space, whatever.
+Eleven short project-management templates in plain Markdown. Each one fits on a page or two, has sample rows and ends with a few rules for using it.
 
-The rule I try to keep: if a template takes more than 5 minutes to update each week, it gets abandoned. So these are kept short. A few are slightly opinionated (the SteerCo agenda especially) — feel free to fork and disagree.
+**Deutsch:** Elf kurze Vorlagen für Projektsteuerung und PMO, von der Risikoliste bis zur Go-live-Prüfung. Die Vorlagen sind auf Englisch, alle Beispieleinträge sind erfunden.
 
----
+## Which template for which question?
 
-## Templates
+| Question | Template |
+|---|---|
+| What could go wrong, and who takes care of it? | [01 RAID log](templates/01-raid-log.md) |
+| Where does the project stand this week? | [02 Status report](templates/02-status-report.md) |
+| Which option do we choose, and why? | [03 Decision brief](templates/03-decision-brief.md) |
+| Who does what by when? | [04 Action tracker](templates/04-action-tracker.md) |
+| Whom do we involve, and how often? | [05 Stakeholder map](templates/05-stakeholder-map.md) |
+| Do we need a formal risk register? | [06 Risk register](templates/06-risk-register.md) |
+| Is the project under control? | [07 Project health check](templates/07-project-health-check.md) |
+| Are we ready to go live? | [08 Go-live checklist](templates/08-go-live-checklist.md) |
+| What does this change cost us? | [09 Change request](templates/09-change-request.md) |
+| When does an issue move up a level? | [10 Escalation matrix](templates/10-escalation-matrix.md) |
+| How do we run a steering committee? | [11 Steering committee agenda](templates/11-steerco-agenda.md) |
 
-### Core delivery (use weekly)
+## Where to start
 
-| # | Template | Use when… |
-|---|---|---|
-| 01 | [RAID Log](templates/01-raid-log.md) | One register for Risks, Assumptions, Issues, Decisions. Replaces 4 scattered docs. |
-| 02 | [Weekly Status Report](templates/02-status-report.md) | Sponsor / SteerCo expects a one-pager that emphasises exceptions, not narrative. |
-| 04 | [Action Tracker](templates/04-action-tracker.md) | Cross-team tasks slipping. Need owner + deadline visibility. |
-| 07 | [Project Health Check](templates/07-project-health-check.md) | 5-question micro-assessment for a quick steering signal. |
+For a small project, take 01, 02 and 04. Add 03 as soon as a decision needs a sponsor. The formal register (06) and the escalation matrix (10) are worth the effort when several suppliers or a regulator are involved.
 
-### Decision-making
+Adjust the thresholds before you use them. A score of 15 or a limit of 5,000 euros is only a sample value.
 
-| # | Template | Use when… |
-|---|---|---|
-| 03 | [Decision Brief](templates/03-decision-brief.md) | A decision needs to be *made* — not endlessly discussed. One A4 page. |
-| 09 | [Change Request (CR)](templates/09-change-request.md) | Scope change needs tracking + impact assessment + sign-off. |
+## Related
 
-### Governance & control
+- [pmo-dashboards](https://github.com/armin-k-pm/pmo-dashboards): Excel files for status, risks and actions
+- [project-operating-rhythm](https://github.com/armin-k-pm/project-operating-rhythm): a fictional project week that uses these templates
 
-| # | Template | Use when… |
-|---|---|---|
-| 06 | [Risk Register (formal)](templates/06-risk-register.md) | Regulated / multi-vendor delivery. ISO 31000 alignment. |
-| 10 | [Escalation Matrix](templates/10-escalation-matrix.md) | Removes the "should we escalate?" debate. Decision rights × time-to-escalate. |
-| 11 | [SteerCo Agenda](templates/11-steerco-agenda.md) | Steering committee = decision meeting. Pre-read + structure + minutes format. |
+The structure follows common practice from the PMBOK Guide, PRINCE2 and ISO 31000.
 
-### Stakeholder & launch
-
-| # | Template | Use when… |
-|---|---|---|
-| 05 | [Stakeholder Map](templates/05-stakeholder-map.md) | Influence × Interest grid + engagement plan per quadrant. |
-| 08 | [Go-Live Readiness Checklist](templates/08-go-live-checklist.md) | T-7 / T-0 / T+7 readiness check before any production switch. |
-
----
-
-## How to use
-
-```bash
-git clone https://github.com/armin-k-pm/pmo-playbooks.git
-cp pmo-playbooks/templates/01-raid-log.md  your-project/raid.md
-# edit, commit to your own project repo
-```
-
-Or copy any template directly from the rendered Markdown on GitHub.
-
-For `.xlsx` / `.docx` versions of any template (used in real SteerCo packs), see the companion repo **[pmo-dashboards](https://github.com/armin-k-pm/pmo-dashboards)**.
-
----
-
-## Methodology references
-
-PMBOK 7th Edition · PRINCE2 (AXELOS) · APM Body of Knowledge · ISO/IEC 21500 · ISO/IEC 31000 · operational lessons from regulated FinTech and EU marketplace delivery.
-
----
-
-## License
-
-[MIT](LICENSE) — fork, adapt, use commercially. Attribution appreciated but not required.
-
----
-
-<sub>Part of [github.com/armin-k-pm](https://github.com/armin-k-pm) · Maintained by Armin K · PMP® · MSc Project Management</sub>
+Armin K, PMP® · [MIT licence](LICENSE)
